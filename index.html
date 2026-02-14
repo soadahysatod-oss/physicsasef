@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Two Forces, One System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Two Forces, One System</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="detaje.html">Details</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="bubbles">
+      <!-- floating bubbles -->
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="hero-text">
+      <h2>A hybrid energy strategy for climate resilience</h2>
+      <div class="info-box">
+        <p class="highlight shimmer">
+          <strong>Focus Plant:</strong> Vau i Dejës Hydropower Plant, operational since 1971, with installed capacity of 250MW.
+        </p>
+        <p class="highlight shimmer">
+          <strong>Climate Challenges:</strong> Recent flooding events highlighted the immediate impact on energy production and system stability.
+        </p>
+        <p class="highlight shimmer">
+          <strong>Hybrid Solution:</strong> Integrating hydropower, solar photovoltaic systems, and battery storage to enhance climate resilience.
+        </p>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/hidro.png" alt="Hydropower Plant">
+      <div class="ripple"></div>
+    </div>
+  </section>
+
+  <!-- Feature Section -->
+  <section class="features">
+    <div class="feature-card slide-in">
+      <h3>Focus Plant</h3>
+      <p class="highlight">
+        Vau i Dejës Hydropower Plant, operational since 1971, with installed capacity of 250MW.
+      </p>
+    </div>
+    <div class="feature-card slide-in">
+      <h3>Climate Challenges</h3>
+      <p class="highlight">
+        Recent flooding events highlighted the immediate impact on energy production and system stability.
+      </p>
+    </div>
+    <div class="feature-card slide-in">
+      <h3>Hybrid Solution</h3>
+      <p class="highlight">
+        Integrating hydropower, solar photovoltaic systems, and battery storage to enhance climate resilience.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Hydropower Albania | Climate Resilience Project</p>
+  </footer>
+
+  <!-- Optional: small JS for scroll animations -->
+  <script>
+    const cards = document.querySelectorAll('.slide-in');
+    window.addEventListener('scroll', () => {
+      cards.forEach(card => {
+        const top = card.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        if(top < windowHeight - 100) {
+          card.classList.add('visible');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
